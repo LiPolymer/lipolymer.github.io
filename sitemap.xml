@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.github.io/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://example.github.io/archives/</loc></url>
-  <url><loc>https://example.github.io/tags/</loc></url>
-  <url><loc>https://example.github.io/posts/markdown-feature-showcase/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://example.github.io/projects/lithopress/</loc></url>
-  <url><loc>https://example.github.io/tags/lithosvelte/</loc></url>
-  <url><loc>https://example.github.io/tags/markdown/</loc></url>
-  <url><loc>https://example.github.io/tags/prose/</loc></url>
-  <url><loc>https://example.github.io/tags/typography/</loc></url>
-  <url><loc>https://example.github.io/categories/guide/</loc></url>
+  <url><loc>https://docs.lipoly.ink/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://docs.lipoly.ink/archives/</loc></url>
+  <url><loc>https://docs.lipoly.ink/tags/</loc></url>
+  <url><loc>https://docs.lipoly.ink/posts/markdown-feature-showcase/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://docs.lipoly.ink/projects/lithopress/</loc></url>
+  <url><loc>https://docs.lipoly.ink/tags/lithosvelte/</loc></url>
+  <url><loc>https://docs.lipoly.ink/tags/markdown/</loc></url>
+  <url><loc>https://docs.lipoly.ink/tags/prose/</loc></url>
+  <url><loc>https://docs.lipoly.ink/tags/typography/</loc></url>
+  <url><loc>https://docs.lipoly.ink/categories/guide/</loc></url>
 </urlset>
