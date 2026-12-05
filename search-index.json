@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "markdown-feature-showcase",
+    "format": "md",
+    "title": "Markdown 与 Litho Prose 全特性排版测试",
+    "description": "集中验收标题嵌套目录、行内排版、全部提示块（Alert）、折叠面板（Expander）、任务列表（Checkbox）、代码块（CodeBlock）、引用与宽表格。",
+    "project": "LithoPress",
+    "projectSlug": "lithopress",
+    "category": "Guide",
+    "tags": [
+      "Markdown",
+      "Prose",
+      "LithoSvelte",
+      "Typography"
+    ],
+    "date": "2026-12-04",
+    "body": "行内排版与基础文本 这是一段用于验收中英文混排节奏的基础段落：LithoPress 使用 MiSans 作为正文字体、JetBrains Mono 作为等宽字体，在 粗体强调 、 斜体注释 、 粗斜体组合 以及 已废弃内容 之间保持克制的视觉对比度。 常用行内语义元素测试： 行内代码：const graph = await buildContentGraph(rootDir, config) 快捷键标注：按下 Ctrl + K 唤起顶栏自动补全搜索，按下 Ctrl + B 收起左侧目录树 文本高亮：用 重点高亮标记 标出需要快速扫读的结论 链接样式：站内跳转到 文章归档，外部链接跳转到 LithoSvelte 仓库（自动附加 target=\" blank\"） 提示块（自动升格为 Litho Alert） 以下 5 种容器语法由 @lithopress/core 的 calloutPlugin 转换，并由 Litho 自动挂载为原生 组件： 补充说明 最佳实践 核心约定 兼容性提示 破坏性变更警告 折叠面板（自动升格为 Litho Expander） 原生 HTML 会被 Litho 自动增强为带平滑展开动效的 ： 点击展开：查看默认收起的折叠详情 这里面可以放补充日志、长堆栈或次要说明文字，支持 行内代码 与列表： 自动保留原有展开/收起状态 支持键盘焦点与无障碍属性 默认展开状态：带 open 属性的折叠面板 当标签带有 open 属性时，初始渲染即处于展开态，适合展示展开预览或嵌套结构。 嵌套子折叠块测试 Litho 按从深到浅顺序升级嵌套 ，确保多层折叠互不干扰。 列表与任务清单（自动升格为 Litho Checkbox） 无序与嵌套列表 内容管线层（@lithopress/core） 文件系统扫描（.md / .svx） 项目分组与同项目上下篇串联 RSS / Sitemap / Search Index 产物生成 表现主题层（@lithopress/theme litho） IDE Activity Bar 与多视图 Explorer 展开式自动补全搜索框 有序列表 1. 在 content/posts/ 下新增 .md 或 .svx 文件 2. 在 frontmatter 中指定 project 与可选的 navTitle 3. 运行 pnpm run build 生成纯静态站点产物 GFM 任务列表 [x] 接入 LithoSvelte 官方 阅读排版容器 [x] 自动将 :::tip 等提示块升级为 [x] 自动将 升级为 [x] 自动将代码块升级为 并联动 [ ] 后续按需补充 Shiki 构建期语法高亮与自定义短代码 引用块 好的工具界面应当在控件级保持紧凑，在布局级保持透气。 — LithoSvelte Design Principle"
+  }
+]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PolyDocs</title>
+    <link>https://example.github.io/</link>
+    <atom:link href="https://example.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <description>what should i write here :&lt;</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Dec 2026 06:34:03 GMT</lastBuildDate>
+    <item>
+      <title>Markdown 与 Litho Prose 全特性排版测试</title>
+      <link>https://example.github.io/posts/markdown-feature-showcase/</link>
+      <guid isPermaLink="true">https://example.github.io/posts/markdown-feature-showcase/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>集中验收标题嵌套目录、行内排版、全部提示块（Alert）、折叠面板（Expander）、任务列表（Checkbox）、代码块（CodeBlock）、引用与宽表格。</description>
+    </item>
+  </channel>
+</rss>
