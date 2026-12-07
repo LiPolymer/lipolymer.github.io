@@ -1,5 +1,22 @@
 [
   {
+    "slug": "composition-in-architecture-design",
+    "format": "md",
+    "title": "架构设计中的组合与继承",
+    "description": "Agentic Coding, 不妨试试 OOP 与 ECS 超级拼装 —— 但组合也应该是有秩序的.",
+    "project": "随笔",
+    "projectSlug": "随笔",
+    "category": "Paper?",
+    "tags": [
+      "Architecture",
+      "OOP",
+      "ECS",
+      "SoftwareEngineering"
+    ],
+    "date": "2026-12-07",
+    "body": "在 AI 几秒钟就能生成数百行代码的今天, \"什么才算好架构\" 反而成了一个比过去更紧迫的问题. 随着大模型能力沿着 Scaling Law 一路狂飙, 生成代码的边际成本正在迅速下降. 当年程序员引以为傲的部分 \"传统手艺\" 肉眼可见地贬值了, 这确实让人有些失落 —— 但硬币的另一面是, 它也把编程的门槛降到了前所未有的低点. 更多人能借着 AI 走进软件开发的世界, 这本来是件好事. 但尴尬的地方在于, 工具的强大往往跑在工程素养前面, 就像把一把电锯塞进了还没摸清木纹走向的新手手里. 抛开社区情绪不谈, 只看产出本身, 一个尤为值得警惕的问题就是 结构失控 : 为了应付眼前的报错, 代码里堆满了一层又一层的防御性补丁, 模块之间缠成一团紧耦合的乱麻. 代码是越来越便宜了, 但理解代码、维护代码, 以及为代码造成的后果负责, 可没有跟着变便宜. 既然大模型写代码的潮流已经不可逆, 如何防止 AI 写出大段看似能跑、实则难以维护的代码, 就成了今天每个开发者都绕不开的课题. 而这个问题的一部分答案, 往往藏在架构设计里, 尤其是系统如何 划分边界、组织能力, 并约束这些能力的组合方式 . 对象? 继承? 接口? 聊起架构里的各种恩怨情仇, 绕不开最经典的面向对象编程 (OOP, Object Oriented Programming). 从 Ole Johan Dahl 和 Kristen Nygaard 在 Simula 里开创现代类与对象的建模方式开始, 这套思想已经陪伴软件行业走过了半个多世纪. OOP 最讨喜的地方, 在于它很大程度上照着我们理解物理世界的直觉来建模: 一辆车, 一个人, 一条狗, 一架飞机, 都可以是一个个独立的对象; 而 \"车\" \"人\" \"狗\" 则是类, 用来概括同一类事物的共性 —— 至于每条狗脾气有多不一样, 那是实例各自的状态. 在此之上, 我们还可以通过继承来表达类型之间的关系, 通过接口来描述对象应当具备的能力, 再通过封装将具体的实现细节藏在对象内部. 比如人和狗都是动物 (虽然听起来有点怪, 但在分类学上确实如此), 而动物又和植物一起归在 \"生物\" 底下. 正因为贴合直觉, 这种建模方式在大量常规业务里依然非常能打. 但系统一旦开始膨胀, 如果我们过于依赖继承树来组织对象的行为, 事情就会越来越拧巴: 现实里两个风马牛不相及的东西, 偏偏可能共享同一种特质 —— 一只鸟会飞, 一架飞机也会飞, 但你总不能为了复用一段飞行逻辑, 硬把飞机塞进动物园里吧? 当然, OOP 并不只有继承. 接口、委托、对象组合等手段本来就可以解决相当一部分问题, Composition over Inheritance 也早已不是什么新鲜观点. 但我们不妨再往前走一步: 如果对象之间的共性不再主要由它们的类型决定, 而是由它们实际拥"
+  },
+  {
     "slug": "markdown-feature-showcase",
     "format": "md",
     "title": "Markdown 与 Litho Prose 全特性排版测试",
@@ -14,6 +31,6 @@
       "Typography"
     ],
     "date": "2026-12-04",
-    "body": "基础排版与行内语义 这是一段用于验收中英文混排节奏的基础段落：LithoPress 采用 MiSans 作为正文字体、JetBrains Mono 作为等宽字体，在 粗体强调 、 斜体注释 、 粗斜体组合 以及 已废弃内容 之间保持克制的视觉对比度。 常用行内语义元素： 行内代码：const graph = await buildContentGraph(rootDir, config) 快捷键标注：按下 Ctrl + K 唤起顶栏自动补全搜索，按下 Ctrl + B 收起左侧目录树 文本高亮：用 重点高亮标记 标出需要快速扫读的结论 链接样式：站内跳转到 文章归档，外部链接跳转到 LithoSvelte 仓库（自动附加 target=\" blank\"） 引用与嵌套引用 好的工具界面应当在控件级保持紧凑，在布局级保持透气。 — LithoSvelte Design Principle 嵌套引用示例： 第一层引用说明：记录某个架构演进决策的原始背景。 第二层嵌套引用：补充后续复盘时发现的边界条件与权衡取舍。 无序、有序与任务清单 无序列表与层级嵌套： 内容管线层（@lithopress/core） 文件系统扫描（.md / .svx） 项目分组与同项目上下篇串联 RSS / Sitemap / Search Index 产物生成 表现主题层（@lithopress/theme litho） IDE Activity Bar 与多视图 Explorer 展开式自动补全搜索框与窄屏吸附式目录 有序列表与构建步骤： 1. 在 content/posts/ 下新增 .md 或 .svx 文件 2. 在 frontmatter 中指定 project 与可选的短标题 navTitle 3. 运行 pnpm run build 生成纯静态站点产物 GFM 任务列表（自动升格为 Litho ）： [x] 接入 LithoSvelte 官方 阅读排版容器 [x] 自动将 :::tip 等提示块升级为 [x] 自动将 升级为 [x] 自动将代码块升级为 并联动 [x] 接入 Shiki 构建期高亮与多学科可视化插件 原生 Litho 交互容器 提示块（Alert） 以下 5 种容器语法由 @lithopress/core 的 calloutPlugin 转换，并由 Litho 自动挂载为原生 组件： 补充说明 最佳实践 核心约定 兼容性提示 破坏性变更警告 折叠面板（Expander） 原生 HTML 会被 Litho 自动增强为带平滑展开动效的 ： 点击展开：查看默认收起的折叠详情 这里面可以放补充日志、长堆栈或次要说明文字，支持 行内代码 与列表： 自动保留原有展开/收起状态 支持键盘焦点与无障碍属性 默认展开状态：带 open 属性的折叠面板 当标签带有 open 属性时"
+    "body": "基础排版与行内语义 这是一段用于验收中英文混排节奏的基础段落：LithoPress 采用 MiSans 作为正文字体、JetBrains Mono 作为等宽字体，在 粗体强调 、 斜体注释 、 粗斜体组合 以及 已废弃内容 之间保持克制的视觉对比度。 常用行内语义元素： 行内代码：普通形式 buildContentGraph(rootDir, config)，或通过 `content`:lang 启用语法高亮，如 const graph = await buildContentGraph(rootDir, config)、 Run 与 SELECT slug, title FROM posts WHERE pinned = true 快捷键标注：按下 Ctrl + K 唤起顶栏自动补全搜索，按下 Ctrl + B 收起左侧目录树 文本高亮：用 重点高亮标记 标出需要快速扫读的结论 链接样式：站内跳转到 文章归档，外部链接跳转到 LithoSvelte 仓库（自动附加 target=\" blank\"） 引用与嵌套引用 好的工具界面应当在控件级保持紧凑，在布局级保持透气。 — LithoSvelte Design Principle 嵌套引用示例： 第一层引用说明：记录某个架构演进决策的原始背景。 第二层嵌套引用：补充后续复盘时发现的边界条件与权衡取舍。 无序、有序与任务清单 无序列表与层级嵌套： 内容管线层（@lithopress/core） 文件系统扫描（.md / .svx） 项目分组与同项目上下篇串联 RSS / Sitemap / Search Index 产物生成 表现主题层（@lithopress/theme litho） IDE Activity Bar 与多视图 Explorer 展开式自动补全搜索框与窄屏吸附式目录 有序列表与构建步骤： 1. 在 content/posts/ 下新增 .md 或 .svx 文件 2. 在 frontmatter 中指定 project 与可选的短标题 navTitle 3. 运行 pnpm run build 生成纯静态站点产物 GFM 任务列表（自动升格为 Litho ）： [x] 接入 LithoSvelte 官方 阅读排版容器 [x] 自动将 :::tip 等提示块升级为 [x] 自动将 升级为 [x] 自动将代码块升级为 并联动 [x] 接入 Shiki 构建期高亮与多学科可视化插件 原生 Litho 交互容器 提示块（Alert） 以下 5 种容器语法由 @lithopress/core 的 calloutPlugin 转换，并由 Litho 自动挂载为原生 组件： 补充说明 最佳实践 核心约定 兼容性提示 破坏性变更警告 同时支持 GitHub 风格的引用提示块标记（ [!NOTE] / [!TI"
   }
 ]

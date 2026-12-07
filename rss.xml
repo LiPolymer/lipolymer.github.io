@@ -6,7 +6,15 @@
     <atom:link href="https://docs.lipoly.ink/rss.xml" rel="self" type="application/rss+xml" />
     <description>what should i write here :&lt;</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:49:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:06:37 GMT</lastBuildDate>
+    <item>
+      <title>架构设计中的组合与继承</title>
+      <link>https://docs.lipoly.ink/posts/composition-in-architecture-design/</link>
+      <guid isPermaLink="true">https://docs.lipoly.ink/posts/composition-in-architecture-design/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Paper?</category>
+      <description>Agentic Coding, 不妨试试 OOP 与 ECS 超级拼装 —— 但组合也应该是有秩序的.</description>
+    </item>
     <item>
       <title>Markdown 与 Litho Prose 全特性排版测试</title>
       <link>https://docs.lipoly.ink/posts/markdown-feature-showcase/</link>
