@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PolyDocs</title>
+    <link>https://docs.lipoly.ink/</link>
+    <atom:link href="https://docs.lipoly.ink/rss.xml" rel="self" type="application/rss+xml" />
+    <description>what should i write here :&lt;</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 07 Dec 2026 07:49:11 GMT</lastBuildDate>
+    <item>
+      <title>Markdown 与 Litho Prose 全特性排版测试</title>
+      <link>https://docs.lipoly.ink/posts/markdown-feature-showcase/</link>
+      <guid isPermaLink="true">https://docs.lipoly.ink/posts/markdown-feature-showcase/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>系统化整理基础排版、Litho 原生交互容器、代码块增强、响应式宽表、跨学科公式、可视化图表与学术引用的完整示例。</description>
+    </item>
+  </channel>
+</rss>
