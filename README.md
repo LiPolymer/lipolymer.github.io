@@ -1,4 +1,2 @@
 # docs.lipoly.ink
-Github Pages
-🏭still constructing...
-check my [blog](https://lipoly.ink/) first?😋
+check my [blog](https://docs.lipoly.ink/) first?😋
